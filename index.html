@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>游戏试玩</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: system-ui, sans-serif;
+      background: #10171d;
+      color: #f5f3ec;
+    }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      align-items: center;
+    }
+    main {
+      width: min(44rem, calc(100% - 3rem));
+      margin: 2rem auto;
+    }
+    h1 {
+      font-size: clamp(2rem, 7vw, 3.5rem);
+      margin: 0 0 1.25rem;
+    }
+    nav {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+      gap: 1rem;
+    }
+    a {
+      display: grid;
+      gap: .35rem;
+      padding: 1.25rem;
+      border-radius: .85rem;
+      border: 1px solid currentColor;
+      text-decoration: none;
+    }
+    a:focus-visible, a:hover {
+      outline: 2px solid currentColor;
+      outline-offset: 3px;
+    }
+    .cheese { color: #ffde98; background: #292116; }
+    .aurora { color: #b3f5ee; background: #15292b; }
+    strong { font-size: 1.35rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>游戏试玩</h1>
+    <nav aria-label="选择游戏">
+      <a class="cheese" href="./cheese-roll.html">
+        <strong>奶酪滚滚</strong>
+        <span>小鼠的平衡冒险</span>
+      </a>
+      <a class="aurora" href="./aurora-preview.html">
+        <strong>极光冰途</strong>
+        <span>Aurora Glide</span>
+      </a>
+    </nav>
+  </main>
+</body>
+</html>
